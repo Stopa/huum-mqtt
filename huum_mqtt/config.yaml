@@ -1,5 +1,5 @@
 name: "Huum MQTT"
-version: "0.1.2"
+version: "0.1.1"
 slug: "huum_mqtt"
 description: "Local Huum sauna control via MQTT Discovery (climate entity, no cloud)"
 url: "https://github.com/kaarelkivistik/huum-mqtt/tree/main/huum_mqtt"

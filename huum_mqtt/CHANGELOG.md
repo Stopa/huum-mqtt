@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.2
+## TBA
 
 - HA state now updates after a start or stop sent from HA on controllers that
   answer with only a 0x07 echo of the command and no 0x08 (seen on
